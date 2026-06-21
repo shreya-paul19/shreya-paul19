@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Shreya Paul 👋
 
-<!--
-**shreya-paul19/shreya-paul19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cybersecurity Student at Presidency University
 
-Here are some ideas to get you started:
+🛡️ Security Research Intern
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Python | Java | C++ | SQL
+
+🌐 Network Security | Threat Analysis | Web Security Testing
+
+🤖 IoT, Raspberry Pi, Arduino & AI Enthusiast
+
+🎯 Aspiring SOC Analyst
+
+📍 Bangalore, India
+
+## 🚀 Skills
+- Python
+- Java
+- C++
+- SQL
+- Linux
+- Git & GitHub
+- Network Security
+- Vulnerability Assessment
+- Incident response
+- OpenCV
+- Arduino
+- Raspberry Pi
+
+## 🏆 Achievements
+- 1st Prize Winner – Code Quest 1.0
+- Security Research Intern – Cambridge Infotech
+- Cyber Security Intern – Prodigy InfoTech
+
+## 📫 Connect With Me
+- LinkedIn: linkedin.com/in/shreya-paul-7687a038b
+- Email: shreyapaul1909@gmail.com
